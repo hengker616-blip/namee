@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gold Royal Slot Machine - Modern</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+    <h1 class="title">🎰 GOLD ROYAL SLOT MODERN 👑</h1>
+
+    <div class="saldo-box">
+        Saldo: <span id="credit">500</span> kredit
+    </div>
+
+    <!-- Bet Options -->
+    <div class="bet-container">
+        <span>Taruhan:</span>
+        <button class="bet-btn" onclick="setBet(10)">10</button>
+        <button class="bet-btn" onclick="setBet(20)">20</button>
+        <button class="bet-btn" onclick="setBet(50)">50</button>
+        <button class="bet-btn" onclick="setBet(100)">100</button>
+        <span id="selectedBet">10</span>
+    </div>
+
+    <!-- Slot Reels -->
+    <div class="slot-container">
+        <div class="reel" id="reel1"></div>
+        <div class="reel" id="reel2"></div>
+        <div class="reel" id="reel3"></div>
+        <div class="reel" id="reel4"></div>
+        <div class="reel" id="reel5"></div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="control-buttons">
+        <button class="spin-btn" onclick="spin()">SPIN</button>
+        <button class="auto-btn" onclick="toggleAutoSpin()">AUTO SPIN</button>
+        <button class="full-btn" onclick="toggleFullscreen()">FULLSCREEN</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <!-- Bonus Round Modal -->
+    <div id="bonusModal" class="bonus-modal">
+        <div class="bonus-content">
+            <h2>🎁 BONUS ROUND!</h2>
+            <button onclick="claimBonus()">CLAIM BONUS</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Audio -->
+<audio id="bgm" loop src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9c81e5b4c1.mp3"></audio>
+<audio id="spinSound" src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_bb193ee270.mp3"></audio>
+<audio id="winSound" src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_506fc4c671.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
